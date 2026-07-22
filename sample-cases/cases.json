@@ -1,0 +1,79 @@
+[
+  {
+    "id": "CASE-2024-001",
+    "title": "主动脉瓣狭窄术前评估",
+    "patientName": "张**",
+    "patientAge": 45,
+    "description": "患者主诉胸闷气短2年，加重1个月。超声心动图提示主动脉瓣重度狭窄。需术前评估瓣膜情况及手术方案。",
+    "diagnosis": "主动脉瓣重度狭窄",
+    "priority": "urgent",
+    "status": "in_progress",
+    "category": "preoperative",
+    "assignedTo": "dr_li",
+    "createdBy": "dr_wang",
+    "reviewDate": "2024-01-20",
+    "metadata": {
+      "modality": "CT",
+      "bodyPart": "心脏",
+      "clinicalIndication": "术前评估"
+    }
+  },
+  {
+    "id": "CASE-2024-002",
+    "title": "左心房扩大评估",
+    "patientName": "李**",
+    "patientAge": 52,
+    "description": "房颤患者，左心房明显扩大。需评估左心房形态及容积，指导消融手术规划。",
+    "diagnosis": "心房颤动，左心房扩大",
+    "priority": "normal",
+    "status": "pending",
+    "category": "preoperative",
+    "assignedTo": "dr_zhang",
+    "createdBy": "dr_wang",
+    "reviewDate": "2024-01-22",
+    "metadata": {
+      "modality": "MRI",
+      "bodyPart": "心脏",
+      "clinicalIndication": "消融术前评估"
+    }
+  },
+  {
+    "id": "CASE-2024-003",
+    "title": "左心室流出道梗阻术后评估",
+    "patientName": "王**",
+    "patientAge": 38,
+    "description": "肥厚型心肌病患者，左心室流出道梗阻术后3个月。需评估手术效果及残留梗阻情况。",
+    "diagnosis": "肥厚型心肌病，LVOT梗阻",
+    "priority": "normal",
+    "status": "completed",
+    "category": "postoperative",
+    "assignedTo": "dr_liu",
+    "createdBy": "dr_wang",
+    "reviewDate": "2024-01-15",
+    "completedAt": "2024-01-18",
+    "metadata": {
+      "modality": "CT",
+      "bodyPart": "心脏",
+      "clinicalIndication": "术后评估"
+    }
+  },
+  {
+    "id": "CASE-2024-004",
+    "title": "先天性心脏病结构评估",
+    "patientName": "赵**",
+    "patientAge": 12,
+    "description": "先天性心脏病患者，复杂心血管结构异常。需要详细的三维结构评估以指导手术方案。",
+    "diagnosis": "复杂先天性心脏病",
+    "priority": "urgent",
+    "status": "under_review",
+    "category": "image_review",
+    "assignedTo": "dr_chen",
+    "createdBy": "dr_liu",
+    "reviewDate": "2024-01-19",
+    "metadata": {
+      "modality": "CTA",
+      "bodyPart": "心血管系统",
+      "clinicalIndication": "术前结构评估"
+    }
+  }
+]

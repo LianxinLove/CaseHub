@@ -1,0 +1,46 @@
+version: '3.8'
+
+services:
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: medical-review-frontend
+    ports:
+      - "3000:80"
+    depends_on:
+      - backend
+    environment:
+      - VITE_API_BASE_URL=http://localhost:8000/api/v1
+      - VITE_APP_TITLE=医学病例评审工作台
+    networks:
+      - medical-review-network
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: medical-review-backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/data:/app/data
+      - ./backend/uploads:/app/uploads
+      - ./DEMO SET:/app/demo-assets:ro
+    environment:
+      - NODE_ENV=production
+      - PORT=8000
+      - DB_PATH=/app/data/medical-review.db
+      - UPLOAD_DIR=/app/uploads
+      - FRONTEND_URL=http://localhost:3000
+    networks:
+      - medical-review-network
+    restart: unless-stopped
+
+networks:
+  medical-review-network:
+    driver: bridge
+
+volumes:
+  database-data:
+  upload-data:

@@ -1,0 +1,136 @@
+[
+  {
+    "id": "AST-2024-001",
+    "caseId": "CASE-2024-001",
+    "title": "主动脉 3D 模型",
+    "description": "基于CT重建的主动脉3D模型，显示瓣膜及升主动脉结构",
+    "type": "model_3d",
+    "format": "stl",
+    "filePath": "/demo-assets/stl/aorta.stl",
+    "fileSize": 4194304,
+    "status": "ready",
+    "sortOrder": 1,
+    "uploadedBy": "system",
+    "metadata": {
+      "anatomicalStructure": "aorta",
+      "vertices": 15000,
+      "faces": 28000,
+      "source": "CT重建"
+    }
+  },
+  {
+    "id": "AST-2024-002",
+    "caseId": "CASE-2024-001",
+    "title": "CT 冠状位图像",
+    "description": "主动脉瓣水平CT冠状位重建图像",
+    "type": "image",
+    "format": "jpg",
+    "filePath": "/demo-assets/images/case001_coronal.jpg",
+    "fileSize": 524288,
+    "width": 1920,
+    "height": 1080,
+    "status": "ready",
+    "sortOrder": 2,
+    "uploadedBy": "system",
+    "metadata": {
+      "modality": "CT",
+      "sliceLocation": "coronal",
+      "seriesNumber": "Series 002"
+    }
+  },
+  {
+    "id": "AST-2024-003",
+    "caseId": "CASE-2024-002",
+    "title": "左心房 3D 模型",
+    "description": "基于MRI重建的左心房3D模型，显示左心房及肺静脉开口",
+    "type": "model_3d",
+    "format": "stl",
+    "filePath": "/demo-assets/stl/LA.stl",
+    "fileSize": 14680064,
+    "status": "ready",
+    "sortOrder": 1,
+    "uploadedBy": "system",
+    "metadata": {
+      "anatomicalStructure": "left_atrium",
+      "vertices": 25000,
+      "faces": 45000,
+      "source": "MRI重建"
+    }
+  },
+  {
+    "id": "AST-2024-004",
+    "caseId": "CASE-2024-003",
+    "title": "左心室流出道 3D 模型",
+    "description": "左心室流出道及主动脉瓣下结构3D模型",
+    "type": "model_3d",
+    "format": "stl",
+    "filePath": "/demo-assets/stl/LVOT.stl",
+    "fileSize": 8388608,
+    "status": "ready",
+    "sortOrder": 1,
+    "uploadedBy": "system",
+    "metadata": {
+      "anatomicalStructure": "left_ventricular_outflow_tract",
+      "vertices": 12000,
+      "faces": 22000,
+      "source": "CT重建"
+    }
+  },
+  {
+    "id": "AST-2024-005",
+    "caseId": "CASE-2024-004",
+    "title": "心血管结构 3D 模型",
+    "description": "复杂先天性心脏病的完整心血管结构3D模型",
+    "type": "model_3d",
+    "format": "stl",
+    "filePath": "/demo-assets/stl/CB.stl",
+    "fileSize": 4194304,
+    "status": "ready",
+    "sortOrder": 1,
+    "uploadedBy": "system",
+    "metadata": {
+      "anatomicalStructure": "cardiovascular_structure",
+      "vertices": 18000,
+      "faces": 32000,
+      "source": "CTA重建"
+    }
+  },
+  {
+    "id": "AST-2024-006",
+    "caseId": "CASE-2024-003",
+    "title": "术前超声图像",
+    "description": "术前经胸超声心动图图像",
+    "type": "image",
+    "format": "jpg",
+    "filePath": "/demo-assets/images/case003_preop_echo.jpg",
+    "fileSize": 399168,
+    "width": 1920,
+    "height": 1080,
+    "status": "ready",
+    "sortOrder": 2,
+    "uploadedBy": "system",
+    "metadata": {
+      "modality": "Echo",
+      "view": "parasternal_long_axis"
+    }
+  },
+  {
+    "id": "AST-2024-007",
+    "caseId": "CASE-2024-003",
+    "title": "术后超声图像",
+    "description": "术后3个月经胸超声心动图图像",
+    "type": "image",
+    "format": "jpg",
+    "filePath": "/demo-assets/images/case003_postop_echo.jpg",
+    "fileSize": 399168,
+    "width": 1920,
+    "height": 1080,
+    "status": "ready",
+    "sortOrder": 3,
+    "uploadedBy": "system",
+    "metadata": {
+      "modality": "Echo",
+      "view": "parasternal_long_axis"
+    }
+  }
+]
